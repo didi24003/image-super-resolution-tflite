@@ -21,5 +21,3 @@ Quick baseline evaluation on a DIV2K subset (x4) to validate the training pipeli
 Open the `.ipynb` notebook in **Google Colab** (GPU recommended), mount Google Drive with the DIV2K dataset and `clb_wsdr_efficientv2_2.py`, and run the cells sequentially.
 ```[cite: 6]
 
----
-
