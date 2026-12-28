@@ -24,4 +24,3 @@ Open the `.ipynb` notebook in **Google Colab** (GPU recommended), mount Google D
 
 ---
 
-Si quieres, pásame el siguiente notebook o dime qué prefieres ajustar y lo hacemos igual de rápido.
