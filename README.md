@@ -8,12 +8,11 @@ Single-image super-resolution (**x4**) on the **DIV2K** dataset using PyTorch. I
 - **Deployment pipeline:** `PyTorch → TorchScript → ONNX → TensorFlow → TFLite`
 - **Evaluation:** PSNR & SSIM metrics
 
-## 📊 Results (Float32 Baseline — 8 epochs)
-| Metric | Epoch 1 | Epoch 8 |
-| :--- | :---: | :---: |
-| **Train Loss** | `0.0918` | `0.0399` |
-| **Val PSNR** | `18.53 dB` | `24.97 dB` |
-| **Val SSIM** | `0.2653` | `0.6002` |
+## 📊 Baseline Results (Validation)
+Quick baseline evaluation on a DIV2K subset (x4) to validate the training pipeline before quantization:
+* **Train Loss:** `0.0918` → `0.0399`
+* **Val PSNR:** `18.53 dB` → `24.97 dB`
+* **Val SSIM:** `0.2653` → `0.6002`
 
 ## 🛠️ Tech Stack
 `PyTorch` · `OpenCV` · `scikit-image` · `ONNX` · `TensorFlow Lite` · `Google Colab`
