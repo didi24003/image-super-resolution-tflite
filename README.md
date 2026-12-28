@@ -18,6 +18,7 @@ Quick baseline evaluation on a DIV2K subset (x4) to validate the training pipeli
 `PyTorch` · `OpenCV` · `scikit-image` · `ONNX` · `TensorFlow Lite` · `Google Colab`
 
 ## ▶️ Usage
-Open the `.ipynb` notebook in **Google Colab** (GPU recommended), mount Google Drive with the DIV2K dataset and `clb_wsdr_efficientv2_2.py`, and run the cells sequentially.
-```[cite: 6]
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/didi24003/image-super-resolution-tflite/blob/main/super_resolution_quantization_tflite.ipynb)
+
+Open [`super_resolution_quantization_tflite.ipynb`](./super_resolution_quantization_tflite.ipynb) in **Google Colab** (GPU recommended), mount Google Drive with the DIV2K dataset and `clb_wsdr_efficientv2_2.py`, and run the cells sequentially.
